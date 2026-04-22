@@ -1,0 +1,11 @@
+[project]
+name = "lista-de-tareas"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "datetime>=6.0",
+    "pymongo>=4.16.0",
+    "typing>=3.10.0.0",
+]
